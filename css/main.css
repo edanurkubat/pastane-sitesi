@@ -1,0 +1,33 @@
+/* css/main.css */
+
+/* Base */
+@import url('base/reset.css');
+@import url('base/variables.css');
+@import url('base/typography.css');
+
+/* Components */
+@import url('components/buttons.css');
+@import url('components/navbar.css');
+@import url('components/product-card.css');
+@import url('components/testimonial-card.css');
+@import url('components/accordion.css');
+
+/* Layout */
+@import url('layout/footer.css');
+
+/* Modules */
+@import url('modules/reveal.css');
+
+/* Sections */
+@import url('sections/hero.css');
+@import url('sections/about.css');
+@import url('sections/categories.css');
+@import url('sections/campaigns.css');
+@import url('sections/gallery.css');
+
+/* Pages */
+@import url('pages/urunler.css');
+@import url('pages/product-detail.css');
+@import url('pages/sepet.css');
+@import url('pages/iletisim.css');
+@import url('pages/hakkimizda.css');

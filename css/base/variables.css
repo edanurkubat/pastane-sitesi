@@ -1,0 +1,68 @@
+/* css/base/variables.css */
+
+:root {
+  /* ===== RENK PALETİ (Sıcak / Premium) ===== */
+  --color-cream: #FBF3E7;        /* Ana arkaplan */
+  --color-cream-dark: #F3E5D0;   /* Alternatif arkaplan */
+  --color-coffee: #3E2723;       /* Ana metin / koyu vurgu */
+  --color-coffee-light: #6D4C41; /* İkincil metin */
+  --color-caramel: #C68B59;      /* Ana marka rengi (buton, link) */
+  --color-caramel-dark: #A9713F; /* Hover durumu */
+  --color-blush: #F4D9D0;        /* Pastel vurgu (rozet, arka fon) */
+  --color-gold: #D4A94A;         /* Premium detay çizgisi, ikon */
+  --color-white: #FFFFFF;
+  --color-error: #B3261E;
+  --color-success: #3C7A5C;
+
+  /* ===== TİPOGRAFİ ===== */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Poppins', sans-serif;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.5rem;
+  --fs-xl: 2rem;
+  --fs-2xl: 2.75rem;
+  --fs-3xl: 3.5rem;
+
+  /* ===== BOŞLUKLAR ===== */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+
+  /* ===== DİĞER ===== */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 999px;
+
+  --shadow-sm: 0 2px 8px rgba(62, 39, 35, 0.08);
+  --shadow-md: 0 8px 24px rgba(62, 39, 35, 0.12);
+  --shadow-lg: 0 16px 40px rgba(62, 39, 35, 0.16);
+
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.35s ease;
+
+  --container-max: 1240px;
+
+  /* Tema değişkenleri (JS ile [data-theme] üzerinden değiştirilecek) */
+  --bg-primary: var(--color-cream);
+  --bg-secondary: var(--color-white);
+  --text-primary: var(--color-coffee);
+  --text-secondary: var(--color-coffee-light);
+}
+
+/* ===== DARK MODE ===== */
+[data-theme="dark"] {
+  --bg-primary: #241815;
+  --bg-secondary: #2E211D;
+  --text-primary: #F3E5D0;
+  --text-secondary: #C9B8AE;
+  --color-cream: #241815;
+  --color-white: #2E211D;
+}

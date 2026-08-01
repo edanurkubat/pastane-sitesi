@@ -1,0 +1,116 @@
+/* css/sections/about.css */
+
+
+.about {
+  padding: var(--space-2xl) var(--space-md);
+}
+
+.about__container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.about__image {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.about__image img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+}
+
+.about__badge {
+  position: absolute;
+  bottom: var(--space-md);
+  left: var(--space-md);
+  background-color: var(--color-caramel);
+  color: var(--color-white);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.2;
+}
+
+.about__badge-number {
+  font-family: var(--font-heading);
+  font-size: var(--fs-xl);
+  font-weight: 700;
+}
+
+.about__badge-text {
+  font-size: var(--fs-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.about__content h2 {
+  margin-bottom: var(--space-md);
+}
+
+.about__content h2 span {
+  color: var(--color-caramel);
+}
+
+.about__content p {
+  margin-bottom: var(--space-sm);
+}
+
+.about__features {
+  display: flex;
+  gap: var(--space-lg);
+  margin: var(--space-lg) 0;
+}
+
+.about__feature {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-xs);
+}
+
+.about__feature-icon {
+  font-size: var(--fs-lg);
+  background-color: var(--color-blush);
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.about__feature h4 {
+  font-size: var(--fs-base);
+  margin-bottom: 2px;
+}
+
+.about__feature p {
+  font-size: var(--fs-sm);
+  margin-bottom: 0;
+}
+
+@media (max-width: 900px) {
+  .about__container {
+    grid-template-columns: 1fr;
+  }
+
+  .about__image img {
+    height: 320px;
+  }
+
+  .about__features {
+    flex-direction: column;
+    gap: var(--space-sm);
+  }
+}

@@ -1,0 +1,152 @@
+/* css/pages/iletisim.css */
+
+.contact-page {
+  padding: calc(var(--space-2xl) + 60px) var(--space-md) var(--space-2xl);
+}
+
+.contact-page__container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.contact-page__header {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+}
+
+/* --- Form --- */
+.contact-form .form-group {
+  margin-bottom: var(--space-md);
+}
+
+.contact-form label {
+  display: block;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(62, 39, 35, 0.15);
+  background-color: var(--bg-secondary);
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--color-caramel);
+}
+
+.contact-form textarea {
+  min-height: 140px;
+}
+
+#contact-success {
+  display: none;
+  text-align: center;
+  padding: var(--space-lg);
+  background-color: var(--color-blush);
+  border-radius: var(--radius-md);
+}
+
+/* --- İletişim bilgileri --- */
+.contact-info__item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.contact-info__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-blush);
+  color: var(--color-caramel-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-info__item h4 {
+  font-size: var(--fs-base);
+  margin-bottom: 2px;
+}
+
+.contact-info__item p {
+  margin: 0;
+  font-size: var(--fs-sm);
+}
+
+.contact-hours {
+  margin: var(--space-lg) 0;
+}
+
+.contact-hours table {
+  width: 100%;
+  font-size: var(--fs-sm);
+  border-collapse: collapse;
+}
+
+.contact-hours td {
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(62, 39, 35, 0.08);
+}
+
+.contact-hours td:last-child {
+  text-align: right;
+  font-weight: 600;
+}
+
+.contact-social {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.contact-social a {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-caramel);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--transition-fast);
+}
+
+.contact-social a:hover {
+  background-color: var(--color-caramel-dark);
+}
+
+.contact-map {
+  margin-top: var(--space-xl);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-map iframe {
+  width: 100%;
+  height: 340px;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
