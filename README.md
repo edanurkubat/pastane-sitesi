@@ -169,16 +169,8 @@ git clone https://github.com/edanurkubat/pastane-sitesi.git
 cd pastane-sitesi
 # Open with Live Server in VS Code
 ```
-
-### 👩‍💻 Developer
-
-**Edanur Kubat**
-Marmara University Technical Sciences Vocational School – Computer Programming
-
-- GitHub: [@edanurkubat](https://github.com/edanurkubat)
-- Email: edanurkubat0@gmail.com
-
-### 🖼️ Ekran Görüntüleri/Screenshots
+---
+### 🖼️ Ekran Resimleri/Screenshots
 
 | Home – Hero Section                   | Categories & About                                |
 | ------------------------------------- | ------------------------------------------------- |
@@ -199,3 +191,13 @@ Marmara University Technical Sciences Vocational School – Computer Programming
 | Dark Mode                               | Mobile View                            |
 | --------------------------------------- | -------------------------------------- |
 | ![Dark Mode](screenshots/dark-mode.png) | ![Mobile](screenshots/mobile-view.png) |
+---
+### 👩‍💻 Developer
+
+**Edanur Kubat**
+Marmara University Technical Sciences Vocational School – Computer Programming
+
+- GitHub: [@edanurkubat](https://github.com/edanurkubat)
+- Email: edanurkubat0@gmail.com
+
+
